@@ -1,0 +1,31 @@
+.promo {
+    background: #F5F7FA;
+    padding: 96px 0;
+}
+
+.promo__content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.promo__group {
+    width: 657px;
+    height: 300px;
+}
+
+.promo__group h1 {
+    font-size: 64px;
+    line-height: 76px;
+    color: #4D4D4D;
+    font-weight: 600;
+    margin-bottom: 16px;
+}
+
+.promo__group h1 span {
+    color: #4CAF4F;
+}
+
+.promo__group p {
+    margin-bottom: 32px;
+}
