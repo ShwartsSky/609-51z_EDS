@@ -1,6 +1,6 @@
 .footer {
     padding: 60px 0 20px;
-    background-color: #263238;
+    background-color: $secondary;
     margin-top: 50px;
 }
 
@@ -20,20 +20,20 @@
     font-size: 14px;
     line-height: 20px;
     font-weight: 400;
-    color: #89939E;
+    color: $regent-gray;
 }
 
 .footer__content h3 {
     font-size: 20px;
     line-height: 28px;
-    color: #FFFFFF;
+    color: $white;
     font-weight: 500;
     margin-bottom: 24px;
 }
 
 .footer__content a {
     font-size: 14px;
-    color: #F5F7FA;
+    color: $light;
     font-weight: 300;
 }
 
@@ -50,7 +50,7 @@
     overflow: hidden;
     width: 291px;
     border-radius: 8px;
-    background-color: #3B464C;
+    background-color: $light-secondary;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -65,12 +65,12 @@
         background: transparent;
         padding: 12px;
         outline: none;
-        color: white;
+        color:$white;
         font-size: 14px;
         line-height: 20px;
 
         &::placeholder {
-            color: #D9DBE1;
+            color: $light-gray;
         }
     }
 
@@ -91,7 +91,7 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        background-color: #3B464C;
+        background-color: $light-secondary;
         border-radius: 50%;
     }
 

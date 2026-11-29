@@ -1,5 +1,5 @@
 .promo {
-    background: #F5F7FA;
+    background: $light;
     padding: 96px 0;
 }
 
@@ -17,13 +17,13 @@
 .promo__group h1 {
     font-size: 64px;
     line-height: 76px;
-    color: #4D4D4D;
+    color: $gray;
     font-weight: 600;
     margin-bottom: 16px;
 }
 
 .promo__group h1 span {
-    color: #4CAF4F;
+    color: $primery;
 }
 
 .promo__group p {
