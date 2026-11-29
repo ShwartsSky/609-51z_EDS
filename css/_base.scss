@@ -42,6 +42,20 @@ a {
 .container {
     max-width: 1152px;
     margin: 0 auto;
+
+    
+    @media (max-width: $breakpoint-xl) {
+        max-width: $container-lg;
+    }
+    @media (max-width: $breakpoint-lg) {
+        max-width: $container-md;
+    }
+    @media (max-width: $breakpoint-md) {
+        max-width: $container-sm;
+    }
+    @media (max-width: $breakpoint-sm) {
+        max-width: 100%;
+    }
 }
 
 button {
