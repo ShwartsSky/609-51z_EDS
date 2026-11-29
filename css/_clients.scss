@@ -1,23 +1,32 @@
 .clients {
     padding: 100px 0 50px;
-}
 
-.clients h2 {
-    text-align: center;
-    font-size: 36px;
-    line-height: 44px;
-    color: $gray;
-    font-weight: 600;
-    margin-bottom: 8px;
+    @media (max-width: $breakpoint-md) {
+        padding: 80px 0 40px;
+    }
 }
 
 .clients p {
     text-align: center;
     margin-bottom: 32px;
+
+    @media (max-width: $breakpoint-md) {
+        width: 100%;
+    }
 }
 
 .clients__img {
     display: flex;
     gap: 80px;
     justify-content: center;
+
+    @media (max-width: $breakpoint-lg) {
+        gap: 36px;
+    }
+
+    @media (max-width: $breakpoint-md) {
+        flex-wrap: wrap;
+        column-gap: 26px;
+        row-gap: 16px;
+    }
 }

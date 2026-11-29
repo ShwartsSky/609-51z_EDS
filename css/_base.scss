@@ -15,6 +15,39 @@ body {
     color: $base-color;
 }
 
+h1 {
+    font-size: 64px;
+    line-height: 119%;
+    color: $gray;
+    font-weight: 600;
+    margin-bottom: 16px;
+
+    span {
+        color: $primery;
+    }
+
+    @media (max-width: $breakpoint-lg) {
+        font-size: 48px;
+    }
+
+    @media (max-width: $breakpoint-md) {
+        font-size: 32px;
+    }
+}
+
+h2 {
+    text-align: center;
+    font-size: 36px;
+    line-height: 122%;
+    color: $gray;
+    font-weight: 600;
+    margin-bottom: 8px;
+
+    @media (max-width: $breakpoint-md) {
+        font-size: 28px;
+        margin-bottom: 14px;
+    }
+}
 
 ul {
     margin: 0;
@@ -33,6 +66,7 @@ button {
 a {
     color: $black;
     text-decoration: none;
+
     &:hover {
         opacity: 0.3;
         transition: 200ms;
@@ -43,16 +77,19 @@ a {
     max-width: 1152px;
     margin: 0 auto;
 
-    
+
     @media (max-width: $breakpoint-xl) {
         max-width: $container-lg;
     }
+
     @media (max-width: $breakpoint-lg) {
         max-width: $container-md;
     }
+
     @media (max-width: $breakpoint-md) {
         max-width: $container-sm;
     }
+
     @media (max-width: $breakpoint-sm) {
         max-width: 100%;
     }
@@ -69,7 +106,7 @@ button {
     color: $primery;
     font-family: "Inter", serif;
     font-size: 14px;
-    line-height: 20px;
+    line-height: 143%;
     font-weight: 400;
 }
 
@@ -80,7 +117,7 @@ button {
     font-family: "Inter", serif;
     color: $white;
     font-size: 14px;
-    line-height: 20px;
+    line-height: 143%;
     font-weight: 400;
 }
 
@@ -91,17 +128,14 @@ button {
     font-family: "Inter", serif;
     color: $white;
     font-size: 16px;
-    line-height: 24px;
+    line-height: 150%;
     font-weight: 400;
 }
 
 .button_icon {
     padding: 12px;
+
     img {
         vertical-align: middle;
     }
-}
-
-.text-right {
-    text-align: right;
 }

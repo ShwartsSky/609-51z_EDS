@@ -3,16 +3,28 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-} 
+}
 
 .desktop-navigation__list {
     display: flex;
     gap: 50px;
+
+    @media (max-width: $breakpoint-xl) {
+        gap: 30px;
+    }
+
+    @media (max-width: $breakpoint-lg) {
+        display: none;
+    }
 }
 
 .desktop-navigation__buttons {
     display: flex;
     gap: 14px;
+
+    @media (max-width: $breakpoint-lg) {
+        display: none;
+    }
 }
 
 .desktop-navigation__list-element_active {

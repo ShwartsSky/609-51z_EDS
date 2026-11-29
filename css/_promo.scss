@@ -1,12 +1,28 @@
 .promo {
     background: $light;
     padding: 96px 0;
+
+    @media (max-width: $breakpoint-md) {
+        padding: 60px 0;
+    }
 }
 
 .promo__content {
     display: flex;
-    justify-content: space-between;
+    gap: 111px;
     align-items: center;
+
+    @media (max-width: $breakpoint-lg) {
+        gap: 40px;
+
+        img {
+            width: 280px;
+        }
+    }
+
+    @media (max-width: $breakpoint-md) {
+        flex-direction: column-reverse;
+    }
 }
 
 .promo__group {
@@ -14,18 +30,14 @@
     height: 300px;
 }
 
-.promo__group h1 {
-    font-size: 64px;
-    line-height: 76px;
-    color: $gray;
-    font-weight: 600;
-    margin-bottom: 16px;
-}
+.promo__group {
+    p {
+        margin-bottom: 32px;
+    }
 
-.promo__group h1 span {
-    color: $primery;
-}
-
-.promo__group p {
-    margin-bottom: 32px;
+    button {
+        @media (max-width: $breakpoint-md) {
+            width: 100%;
+        }
+    }
 }
