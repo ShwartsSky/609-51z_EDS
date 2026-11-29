@@ -102,6 +102,9 @@
     .button_icon {
         padding-left: 0;
     }
+    @media (max-width: $breakpoint-sm) {
+        width: 100%;
+    }
 }
 
 .footer__item {

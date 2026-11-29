@@ -29,4 +29,15 @@
         column-gap: 26px;
         row-gap: 16px;
     }
+
+    @media (max-width: $breakpoint-sm) {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    img {
+        @media (max-width: $breakpoint-sm) {
+            margin: 0 auto;
+        }
+    }
 }

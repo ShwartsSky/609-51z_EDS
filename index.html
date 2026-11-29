@@ -15,37 +15,78 @@
 
 <body>
     <header>
-        <div class="container">
-            <nav class="desktop-navigation">
-                <a class="desktop-navigation__logo" href="#">
-                    <img src="img/logo.svg" width="154.49" height="24" alt="Логотип Nexcent">
-                </a>
-                <ul class="desktop-navigation__list">
-                    <li class="desktop-navigation__list-element_active">
-                        <a href="#">Home</a>
-                    </li>
-                    <li>
-                        <a href="#">Service</a>
-                    </li>
-                    <li>
-                        <a href="#">Feature</a>
-                    </li>
-                    <li>
-                        <a href="#">Product</a>
-                    </li>
-                    <li>
-                        <a href="#">Testimonial</a>
-                    </li>
-                    <li>
-                        <a href="#">FAQ</a>
-                    </li>
-                </ul>
-                <div class="desktop-navigation__buttons">
-                    <button class="button_light-small">Login</button>
-                    <button class="button_primary-small">Sign up</button>
+        <nav class="desktop-navigation">
+            <div class="container">
+                <div class="desktop-navigation__wrap">
+                    <a class="desktop-navigation__logo" href="#">
+                        <img src="img/logo.svg" width="154.49" height="24" alt="Логотип Nexcent">
+                    </a>
+                    <ul class="navigation__list">
+                        <li class="desktop-navigation__list-element_active">
+                            <a href="#">Home</a>
+                        </li>
+                        <li>
+                            <a href="#">Service</a>
+                        </li>
+                        <li>
+                            <a href="#">Feature</a>
+                        </li>
+                        <li>
+                            <a href="#">Product</a>
+                        </li>
+                        <li>
+                            <a href="#">Testimonial</a>
+                        </li>
+                        <li>
+                            <a href="#">FAQ</a>
+                        </li>
+                    </ul>
+                    <div class="navigation__buttons">
+                        <button class="button_light-small">Login</button>
+                        <button class="button_primary-small">Sign up</button>
+                    </div>
                 </div>
-            </nav>
-        </div>
+            </div>
+        </nav>
+        <nav class="mobile-navigation">
+            <div class="mobile-navigation__wrap">
+                <div class="container">
+                    <div class="mobile-navigation__header">
+                        <img src="img/Logo-sm.svg" alt="logo">
+                        <button class="mobile-navigation__header-button">
+                            <img src="img/menu-open.svg" alt="menu open" class="icon_menu-open">
+                            <img src="img/menu-close.svg" alt="menu close" class="icon_menu-close">
+                        </button>
+                    </div>
+                    <div class="mobile-navigation__content">
+                        <ul class="navigation__list">
+                            <li class="navigation__list-element_active">
+                                <a href="#">Home</a>
+                            </li>
+                            <li>
+                                <a href="#">Service</a>
+                            </li>
+                            <li>
+                                <a href="#">Feature</a>
+                            </li>
+                            <li>
+                                <a href="#">Product</a>
+                            </li>
+                            <li>
+                                <a href="#">Testimonial</a>
+                            </li>
+                            <li>
+                                <a href="#">FAQ</a>
+                            </li>
+                        </ul>
+                        <div class="navigation__buttons">
+                            <button class="button_light-small">Login</button>
+                            <button class="button_primary-small">Sign up</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
     </header>
     <main>
         <section class="promo">
@@ -114,7 +155,7 @@
         <div class="container">
             <div class="footer__content">
                 <div class="footer__logo">
-                    <img  src="img/Logo-xl.svg" alt="logo Nexcent">
+                    <img src="img/Logo-xl.svg" alt="logo Nexcent">
                 </div>
                 <div class="footer__item">
                     <h3>Company</h3>
@@ -154,9 +195,11 @@
                     <h3>Stay up to date</h3>
                     <form action="" class="footer__form">
                         <label>
-                            <input class="footer__form-input" type="email" name="email" id="email" placeholder="Your email address">
+                            <input class="footer__form-input" type="email" name="email" id="email"
+                                placeholder="Your email address">
                         </label>
-                        <button class="button_icon" type="submit"><img src="img/Vector_button.svg" alt="vector button"></button>
+                        <button class="button_icon" type="submit"><img src="img/Vector_button.svg"
+                                alt="vector button"></button>
                     </form>
                     <ul class="footer__item-social">
                         <li>
@@ -187,5 +230,7 @@
             </div>
         </div>
     </footer>
+    <script src="js/main.js"></script>
 </body>
+
 </html>
