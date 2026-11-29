@@ -24,19 +24,11 @@
     @media (max-width: $breakpoint-xl) {
         gap: 30px;
     }
-
-    // @media (max-width: $breakpoint-lg) {
-    //     display: none;
-    // }
 }
 
 .navigation__buttons {
     display: flex;
     gap: 14px;
-
-    // @media (max-width: $breakpoint-lg) {
-    //     display: none;
-    // }
 }
 
 .navigation__list-element_active {
